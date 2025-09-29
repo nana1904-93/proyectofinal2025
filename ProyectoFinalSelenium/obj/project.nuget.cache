@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "KUO0TlLAnH8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Nana\\Desktop\\ProyectoFinal\\ProyectoFinalSelenium\\ProyectoFinalSelenium.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Nana\\.nuget\\packages\\dotnetseleniumextras.waithelpers\\3.11.0\\dotnetseleniumextras.waithelpers.3.11.0.nupkg.sha512",
+    "C:\\Users\\Nana\\.nuget\\packages\\selenium.support\\4.35.0\\selenium.support.4.35.0.nupkg.sha512",
+    "C:\\Users\\Nana\\.nuget\\packages\\selenium.webdriver\\4.35.0\\selenium.webdriver.4.35.0.nupkg.sha512",
+    "C:\\Users\\Nana\\.nuget\\packages\\selenium.webdriver.chromedriver\\140.0.7339.20700\\selenium.webdriver.chromedriver.140.0.7339.20700.nupkg.sha512",
+    "C:\\Users\\Nana\\.nuget\\packages\\selenium.webdriver.msedgedriver\\140.0.3485.66\\selenium.webdriver.msedgedriver.140.0.3485.66.nupkg.sha512"
+  ],
+  "logs": []
+}
